@@ -1,0 +1,62 @@
+.head{
+    height: 2%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.main{
+    height: 5%;
+    font-size: 70px;
+    display: flex;
+    /* font-size: 120px; */
+    align-items: center;
+    justify-content: center;
+}
+.header{
+    height: 15%;
+    width: 80%;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    display: grid;
+     grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(2,1fr);
+    gap: 2%;
+}
+
+.item{
+    /* display: grid; */
+    /* grid-template-columns: repeat(4,1fr); */
+    /* grid-template-rows: repeat(2,1fr); */
+    height: 280px;
+    /* width: 0%; */
+    gap: 2rem;
+    border: 1px solid rgb(225, 215, 215);
+}
+img{
+    height: 100px;
+    
+}
+
+h1{
+    font-size: medium;
+}
+
+.button{
+    margin-top: 30px;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    grid-template-columns: repeat(2,1fr);
+  
+}
+.content{
+    font-size: 15px;
+}
+button{
+    border-radius: 10px;
+}
